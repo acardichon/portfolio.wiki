@@ -44,7 +44,7 @@ Notability is a powerful tool that college students can leverage as they take no
 
 # More with Notability
 
-Learn more about how to create a digital bullet journal with the video below:
+Bullet journals are places where you can create further organization for yourself using bullet points. They can be used to track progress and goals in academic and personal settings with many creative elements. Learn more about how to create a digital bullet journal with Notability using the video below:
 
 <div align="left">
       <a href="https://www.youtube.com/watch?v=vhJk8hMRw-k">

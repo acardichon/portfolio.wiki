@@ -40,3 +40,13 @@ Combining files in Notability allows you to merge multiple documents, notes, or 
 # Conclusion
 
 Notability is a powerful tool that college students can leverage as they take notes and manage multiple documents. By understanding how to combine files effectively in Notability, students can enhance their workflow, organization, and productivity, ultimately optimizing their academic success.
+
+# More with Notability
+
+Learn more about how to create a digital bullet journal with the video below:
+
+<div align="left">
+      <a href="https://www.youtube.com/watch?v=vhJk8hMRw-k">
+         <img src="https://img.youtube.com/vi/vhJk8hMRw-k/0.jpg" style="width:100%;">
+      </a>
+</div>

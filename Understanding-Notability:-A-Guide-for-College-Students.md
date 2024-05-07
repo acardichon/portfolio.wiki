@@ -6,6 +6,7 @@
 3. [Combining Files in Notability](#Combining-Files-in-Notability)
 4. [Tips for Efficient File Combination](#Tips-for-Efficient-File-Combination)
 5. [Conclusion](#Conclusion)
+6. [More with Notability](#More-with-Notability)
 
 # Introduction to Notability
 

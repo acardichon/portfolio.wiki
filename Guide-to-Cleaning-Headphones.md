@@ -1,4 +1,4 @@
-![image](https://images.app.goo.gl/DvyZgXCeGDaSW1W26)
+![image](
 
 # Table of Contents
 1. [Introduction](#Introduction)

@@ -1,4 +1,4 @@
-![image](https://github.com/acardichon/portfolio/blob/ba13f9b79dbce28f40937c52b956f8e3d55e67fa/headphones%20pic.jpeg)
+![image](https://github.com/acardichon/portfolio/blob/ba13f9b79dbce28f40937c52b956f8e3d55e67fa/notability.jpg)
 
 # Table of Contents
 1. [Introduction to Notability](#Introduction-to-Notability)

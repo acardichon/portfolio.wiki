@@ -6,7 +6,7 @@
 3. [Combining Files in Notability](#Combining-Files-in-Notability)
 4. [Tips for Efficient File Combination](#Tips-for-Efficient-File-Combination)
 5. [Conclusion](#Conclusion)
-6. [More with Notability](#More-with-Notability)
+6. [More with Notability: Bullet Journaling](#More-with-Notability:-Bullet-Journaling)
 
 # Introduction to Notability
 
@@ -42,7 +42,7 @@ Combining files in Notability allows you to merge multiple documents, notes, or 
 
 Notability is a powerful tool that college students can leverage as they take notes and manage multiple documents. By understanding how to combine files effectively in Notability, students can enhance their workflow, organization, and productivity, ultimately optimizing their academic success.
 
-# More with Notability
+# More with Notability: Bullet Journaling
 
 Bullet journals are places where you can create further organization for yourself using bullet points. They can be used to track progress and goals in academic and personal settings with many creative elements. Learn more about how to create a digital bullet journal with Notability using the video below:
 

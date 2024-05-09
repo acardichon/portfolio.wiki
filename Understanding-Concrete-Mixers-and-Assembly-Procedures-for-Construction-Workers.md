@@ -1,4 +1,4 @@
-
+https://github.com/acardichon/portfolio/blob/e8169140b930f70f8578b3aa8a4c604009fd6c00/concrete%20mixer.jpeg
 
 **1. Introduction to Concrete Mixers**
 Concrete mixers are essential tools in construction projects for efficiently mixing cement, aggregate, water, and additives to produce concrete of various consistencies. Different types of concrete mixers are available, each suited for specific applications and project requirements. This guide aims to familiarize construction workers new to the field with the types of concrete mixers and safe assembly procedures.

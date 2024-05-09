@@ -1,10 +1,10 @@
 ![image](https://github.com/acardichon/portfolio/blob/e8169140b930f70f8578b3aa8a4c604009fd6c00/concrete%20mixer.jpeg)
 
 # Table of Contents
-1. [Introduction to Concrete Mixers](#Introduction-to-Concrete-Mixers)
-2. [Types of Concrete Mixers](#Types-of-Concrete-Mixers)
-3. [Safe Assembly Procedures](#Safe-Assembly-Procedures)
-4. [Conclusion](#Conclusion)
+- [Introduction to Concrete Mixers](#Introduction-to-Concrete-Mixers)
+- [Types of Concrete Mixers](#Types-of-Concrete-Mixers)
+- [Safe Assembly Procedures](#Safe-Assembly-Procedures)
+- [Conclusion](#Conclusion)
 
 # Introduction to Concrete Mixers
 

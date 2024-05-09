@@ -26,6 +26,7 @@ Before you start cleaning your headphones, the following materials can be useful
 # Cleaning Over-Ear and On-Ear Headphones 
 
 To clean over-ear and on-ear headphones:
+
 1. Carefully detach the earpads from the headphones carefully, following the manufacturer's instructions if available.
 2. Gently wipe the surface of the earpads to remove any dirt and oil using a microfiber cloth dampened with a mild soap and water solution. Try to avoid saturating the earpads with excess moisture.
 3. Continue wiping the headband and frame with the damp microfiber cloth, paying special attention to seams and crevices.
@@ -34,6 +35,7 @@ To clean over-ear and on-ear headphones:
 # Cleaning In-Ear and Earbud Headphones
 
 To clean in-ear and earbud headphones:
+
 1. Detach the silicone or foam ear tips from the earpieces cautiously.
 2. Delicately wipe the ear tips to remove earwax and dirt buildup using a microfiber cloth and mild soap solution.
 3. Use a soft-bristled toothbrush or cotton swab dipped in isopropyl alcohol to cleanse the earpieces, focusing on intricate areas where debris may accumulate.

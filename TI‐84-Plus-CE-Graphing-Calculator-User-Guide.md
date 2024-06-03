@@ -1,4 +1,4 @@
-
+![image](https://github.com/acardichon/portfolio/blob/b66745b8bee00ed15e790a39c6bf5636879b58b7/Texas_Instruments_New_Calculator.jpeg)
 
 
 # Table of Contents
